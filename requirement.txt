@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-jose
+passlib[bcrypt]
+python-multipart
+langchain
+langchain-community
+sentence-transformers
+qdrant-client
+pypdf
+python-dotenv
+pymysql
+chromadb
